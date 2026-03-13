@@ -1,0 +1,2692 @@
+{
+  "RootObjectUUID": "7AEDA8CE-59BB-4B0E-9860-7A1B6F7652BD",
+  "MetaVersion": "17.0.0000",
+  "ObjectJsons": {
+    "3C8CAA5D-A94A-432F-8283-7787610BAD81": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Payment_Dim_Store_5",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 0,
+              "Y": 0
+            },
+            {
+              "X": 340,
+              "Y": 148
+            },
+            {
+              "X": 680,
+              "Y": 297
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "1548F962-1D61-4863-811B-FCE739EFEE4A"
+            },
+            {
+              "Index": 2,
+              "RefUUID": "9CF95646-E6AF-4D5C-AB67-CD7A6D222B84"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C"
+        }
+      }
+    ],
+    "56EC62B4-6A62-4611-9FD3-289FF8C36A70": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Payment_Dim_Customer_4",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 80,
+              "Y": 489
+            },
+            {
+              "X": 40,
+              "Y": 244
+            },
+            {
+              "X": 0,
+              "Y": 0
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "1548F962-1D61-4863-811B-FCE739EFEE4A"
+            },
+            {
+              "Index": 2,
+              "RefUUID": "357C48CC-B9D4-4ECC-9EEE-ED342E8BE0EF"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C"
+        }
+      }
+    ],
+    "39D409AE-8BC9-4927-8934-8BB314692B6E": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Payment_Dim_Date_1",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 20,
+              "Y": 467
+            },
+            {
+              "X": 0,
+              "Y": 408
+            },
+            {
+              "X": 240,
+              "Y": 350
+            },
+            {
+              "X": 480,
+              "Y": 175
+            },
+            {
+              "X": 460,
+              "Y": 0
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "1548F962-1D61-4863-811B-FCE739EFEE4A"
+            },
+            {
+              "Index": 4,
+              "RefUUID": "E76D50B8-FE19-41C4-A50D-E4586F6C62CE"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C"
+        }
+      }
+    ],
+    "69E45BF1-4762-4250-97C9-12DBB2B88411": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Payment_Fact_Rental_3",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 20,
+              "Y": 175
+            },
+            {
+              "X": 0,
+              "Y": 87
+            },
+            {
+              "X": 430,
+              "Y": 0
+            },
+            {
+              "X": 860,
+              "Y": 35
+            },
+            {
+              "X": 840,
+              "Y": 70
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "1548F962-1D61-4863-811B-FCE739EFEE4A"
+            },
+            {
+              "Index": 4,
+              "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C"
+        }
+      }
+    ],
+    "7C042FDE-4008-44C5-9981-1DF0598A56B1": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Rental_Dim_Staff_6",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 590,
+              "Y": 0
+            },
+            {
+              "X": 295,
+              "Y": 126
+            },
+            {
+              "X": 0,
+              "Y": 253
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+            },
+            {
+              "Index": 2,
+              "RefUUID": "777238B3-B0C6-4A75-90DC-12060EE2B451"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0"
+        }
+      }
+    ],
+    "7AEDA8CE-59BB-4B0E-9860-7A1B6F7652BD": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "",
+        "ObjectTypeID": "ModelWorkspace",
+        "ObjectTypeDisplayName": "ModelWorkspace",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": [
+          "B3364373-9B2E-4D0D-949A-555611BCA1EC",
+          "E213D14F-D695-46E4-9E69-AF73CBAEA542",
+          "1B4ED3B6-CE31-4B62-9717-A84F7D0DC3EA"
+        ]
+      },
+      {
+        "_VERSION_": "17.0.0000"
+      }
+    ],
+    "F0AFA052-55C6-4A71-8BF5-03EBA30D2356": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Rental_Dim_Date_1",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 400,
+              "Y": 467
+            },
+            {
+              "X": 0,
+              "Y": 233
+            },
+            {
+              "X": 20,
+              "Y": 0
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+            },
+            {
+              "Index": 2,
+              "RefUUID": "E76D50B8-FE19-41C4-A50D-E4586F6C62CE"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0"
+        }
+      }
+    ],
+    "E83B891D-01FF-4F94-921B-27E0CFE44F50": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Fact_Rental",
+        "ObjectTypeID": "MVDiagramModelObject_Table",
+        "ObjectTypeDisplayName": "MVDiagramModelObject_Table",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0",
+        "DisplayMode": "Auto",
+        "Color": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          }
+        },
+        "IsBold": false
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0",
+        "DisplayMode": "Auto",
+        "ThemeColor": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          },
+          "UsingThemeColor": false
+        },
+        "IsBold": false
+      }
+    ],
+    "1548F962-1D61-4863-811B-FCE739EFEE4A": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Fact_Payment",
+        "ObjectTypeID": "MVDiagramModelObject_Table",
+        "ObjectTypeDisplayName": "MVDiagramModelObject_Table",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C",
+        "DisplayMode": "Auto",
+        "Color": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          }
+        },
+        "IsBold": false
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C",
+        "DisplayMode": "Auto",
+        "ThemeColor": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          },
+          "UsingThemeColor": false
+        },
+        "IsBold": false
+      }
+    ],
+    "E7292C72-BB7D-446E-9630-43EBD8ACB0F3": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "",
+        "ObjectTypeID": "MVDiagram",
+        "ObjectTypeDisplayName": "MVDiagram",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": [
+          "E76D50B8-FE19-41C4-A50D-E4586F6C62CE",
+          "357C48CC-B9D4-4ECC-9EEE-ED342E8BE0EF",
+          "67EFDE1E-D3F2-46FD-A0EE-E5B4CF65CB56",
+          "E83B891D-01FF-4F94-921B-27E0CFE44F50",
+          "1548F962-1D61-4863-811B-FCE739EFEE4A",
+          "777238B3-B0C6-4A75-90DC-12060EE2B451",
+          "9CF95646-E6AF-4D5C-AB67-CD7A6D222B84",
+          "F0AFA052-55C6-4A71-8BF5-03EBA30D2356",
+          "3D05D621-E8CC-4437-9E4D-3FDF55ECE108",
+          "450D1BEB-0C5E-4345-A798-95C7244B11B6",
+          "147B3E5B-4F1C-4B54-B2F3-ED70E6176878",
+          "44F6708D-A9BE-475E-B150-DC4455C1AA76",
+          "7C042FDE-4008-44C5-9981-1DF0598A56B1",
+          "39D409AE-8BC9-4927-8934-8BB314692B6E",
+          "C012CA18-415D-4E07-88C1-95932F627463",
+          "69E45BF1-4762-4250-97C9-12DBB2B88411",
+          "56EC62B4-6A62-4611-9FD3-289FF8C36A70",
+          "3C8CAA5D-A94A-432F-8283-7787610BAD81"
+        ]
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Notation": "Default",
+        "PaperType": "A4_Landscape",
+        "PaperSize": {
+          "Width": 1753,
+          "Height": 1240
+        },
+        "PagesSize": {
+          "Width": 1,
+          "Height": 1
+        },
+        "BlackAndWhite": false,
+        "DatabaseObjectFontName": "Default",
+        "DatabaseObjectFontSize": 14,
+        "ShowDatabaseObjectComments": false,
+        "ShowTableFieldComments": false,
+        "ShowDatabaseName": false,
+        "DiagramObjects": [
+          {
+            "Name": "Dim_Date",
+            "Rect": {
+              "X": 650,
+              "Y": 80,
+              "Width": 200,
+              "Height": 350
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "E76D50B8-FE19-41C4-A50D-E4586F6C62CE"
+          },
+          {
+            "Name": "Dim_Customer",
+            "Rect": {
+              "X": 130,
+              "Y": 80,
+              "Width": 200,
+              "Height": 350
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "357C48CC-B9D4-4ECC-9EEE-ED342E8BE0EF"
+          },
+          {
+            "Name": "Dim_Film",
+            "Rect": {
+              "X": 1310,
+              "Y": 80,
+              "Width": 200,
+              "Height": 350
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "67EFDE1E-D3F2-46FD-A0EE-E5B4CF65CB56"
+          },
+          {
+            "Name": "Fact_Rental",
+            "Rect": {
+              "X": 1030,
+              "Y": 530,
+              "Width": 200,
+              "Height": 300
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+          },
+          {
+            "Name": "Fact_Payment",
+            "Rect": {
+              "X": 410,
+              "Y": 530,
+              "Width": 200,
+              "Height": 300
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "1548F962-1D61-4863-811B-FCE739EFEE4A"
+          },
+          {
+            "Name": "Dim_Staff",
+            "Rect": {
+              "X": 240,
+              "Y": 910,
+              "Width": 200,
+              "Height": 300
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "777238B3-B0C6-4A75-90DC-12060EE2B451"
+          },
+          {
+            "Name": "Dim_Store",
+            "Rect": {
+              "X": 1290,
+              "Y": 910,
+              "Width": 200,
+              "Height": 300
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "9CF95646-E6AF-4D5C-AB67-CD7A6D222B84"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Date_1",
+            "Rect": {
+              "X": 630,
+              "Y": 130,
+              "Width": 400,
+              "Height": 467
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "F0AFA052-55C6-4A71-8BF5-03EBA30D2356"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Customer_2",
+            "Rect": {
+              "X": 110,
+              "Y": 130,
+              "Width": 1140,
+              "Height": 511
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "3D05D621-E8CC-4437-9E4D-3FDF55ECE108"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Store_3",
+            "Rect": {
+              "X": 1230,
+              "Y": 685,
+              "Width": 60,
+              "Height": 295
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "450D1BEB-0C5E-4345-A798-95C7244B11B6"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Date_4",
+            "Rect": {
+              "X": 850,
+              "Y": 130,
+              "Width": 180,
+              "Height": 489
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "147B3E5B-4F1C-4B54-B2F3-ED70E6176878"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Film_5",
+            "Rect": {
+              "X": 1230,
+              "Y": 130,
+              "Width": 80,
+              "Height": 533
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "44F6708D-A9BE-475E-B150-DC4455C1AA76"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Staff_6",
+            "Rect": {
+              "X": 440,
+              "Y": 707,
+              "Width": 590,
+              "Height": 253
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "7C042FDE-4008-44C5-9981-1DF0598A56B1"
+          },
+          {
+            "Name": "relation_Fact_Payment_Dim_Date_1",
+            "Rect": {
+              "X": 390,
+              "Y": 130,
+              "Width": 480,
+              "Height": 467
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "39D409AE-8BC9-4927-8934-8BB314692B6E"
+          },
+          {
+            "Name": "relation_Fact_Payment_Dim_Staff_2",
+            "Rect": {
+              "X": 390,
+              "Y": 641,
+              "Width": 70,
+              "Height": 319
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "C012CA18-415D-4E07-88C1-95932F627463"
+          },
+          {
+            "Name": "relation_Fact_Payment_Fact_Rental_3",
+            "Rect": {
+              "X": 390,
+              "Y": 510,
+              "Width": 860,
+              "Height": 175
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "69E45BF1-4762-4250-97C9-12DBB2B88411"
+          },
+          {
+            "Name": "relation_Fact_Payment_Dim_Customer_4",
+            "Rect": {
+              "X": 330,
+              "Y": 130,
+              "Width": 80,
+              "Height": 489
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "56EC62B4-6A62-4611-9FD3-289FF8C36A70"
+          },
+          {
+            "Name": "relation_Fact_Payment_Dim_Store_5",
+            "Rect": {
+              "X": 610,
+              "Y": 663,
+              "Width": 680,
+              "Height": 297
+            },
+            "InProportions": false,
+            "IsLocked": false,
+            "RefUUID": "3C8CAA5D-A94A-432F-8283-7787610BAD81"
+          }
+        ]
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "ShowTableFieldNotNull": false,
+        "ShowTableSubfields": true
+      }
+    ],
+    "450D1BEB-0C5E-4345-A798-95C7244B11B6": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Rental_Dim_Store_3",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 0,
+              "Y": 0
+            },
+            {
+              "X": 30,
+              "Y": 147
+            },
+            {
+              "X": 60,
+              "Y": 295
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+            },
+            {
+              "Index": 2,
+              "RefUUID": "9CF95646-E6AF-4D5C-AB67-CD7A6D222B84"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0"
+        }
+      }
+    ],
+    "9CF95646-E6AF-4D5C-AB67-CD7A6D222B84": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Store",
+        "ObjectTypeID": "MVDiagramModelObject_Table",
+        "ObjectTypeDisplayName": "MVDiagramModelObject_Table",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "RefUUID": "44FE8958-A625-493C-9373-77542E4A4096",
+        "DisplayMode": "Auto",
+        "Color": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          }
+        },
+        "IsBold": false
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "RefUUID": "44FE8958-A625-493C-9373-77542E4A4096",
+        "DisplayMode": "Auto",
+        "ThemeColor": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          },
+          "UsingThemeColor": false
+        },
+        "IsBold": false
+      }
+    ],
+    "1B4ED3B6-CE31-4B62-9717-A84F7D0DC3EA": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Diagram_1",
+        "ObjectTypeID": "Diagram",
+        "ObjectTypeDisplayName": "Diagram",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": [
+          "E7292C72-BB7D-446E-9630-43EBD8ACB0F3"
+        ]
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Name": "Diagram_1",
+        "DefaultModel": "E213D14F-D695-46E4-9E69-AF73CBAEA542",
+        "CreateTime": 1771915160,
+        "ModifyTime": 1771921921
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "Remarks": ""
+      }
+    ],
+    "8171D282-5338-4B7A-B0A7-A54450A7F79C": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Fact_Payment",
+        "ObjectTypeID": "Table_LOGICAL",
+        "ObjectTypeDisplayName": "Table_LOGICAL",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Fields": [
+          {
+            "Name": "Payment_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Date_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Customer_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Staff_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Store_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Rental_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Payment_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Amount",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 2,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Payment_Count",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          }
+        ],
+        "ForeignKeys": [
+          {
+            "Name": "relation_Fact_Payment_Dim_Date_1",
+            "Fields": [
+              "Date_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Date",
+            "ReferencedFields": [
+              "Date_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Payment_Dim_Staff_2",
+            "Fields": [
+              "Staff_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Staff",
+            "ReferencedFields": [
+              "Staff_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Payment_Fact_Rental_3",
+            "Fields": [
+              "Rental_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Fact_Rental",
+            "ReferencedFields": [
+              "Rental_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Payment_Dim_Customer_4",
+            "Fields": [
+              "Customer_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Customer",
+            "ReferencedFields": [
+              "Customer_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Payment_Dim_Store_5",
+            "Fields": [
+              "Store_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Store",
+            "ReferencedFields": [
+              "Store_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          }
+        ],
+        "PrimaryKey": {
+          "Name": "",
+          "Fields": [
+            "Payment_Key"
+          ]
+        },
+        "Comment": ""
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelOption": {
+          "DimensionalRole": "Unknown",
+          "DataVaultComponent": "Unknown"
+        }
+      }
+    ],
+    "8E53AB28-1999-49AF-82DD-5537BF3C6879": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Customer",
+        "ObjectTypeID": "Table_LOGICAL",
+        "ObjectTypeDisplayName": "Table_LOGICAL",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Fields": [
+          {
+            "Name": "Customer_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Customer_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "First_Name",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Last_Name",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Email",
+            "Type": "STRING",
+            "Length": 100,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Active",
+            "Type": "BOOLEAN",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Create_Date",
+            "Type": "DATE",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Address",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "District",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "City",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Country",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Postal_Code",
+            "Type": "STRING",
+            "Length": 20,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Phone",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          }
+        ],
+        "PrimaryKey": {
+          "Name": "",
+          "Fields": [
+            "Customer_Key"
+          ]
+        },
+        "Comment": ""
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelOption": {
+          "DimensionalRole": "Unknown",
+          "DataVaultComponent": "Unknown"
+        }
+      }
+    ],
+    "3D05D621-E8CC-4437-9E4D-3FDF55ECE108": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Rental_Dim_Customer_2",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 1120,
+              "Y": 511
+            },
+            {
+              "X": 1140,
+              "Y": 430
+            },
+            {
+              "X": 570,
+              "Y": 350
+            },
+            {
+              "X": 0,
+              "Y": 175
+            },
+            {
+              "X": 20,
+              "Y": 0
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+            },
+            {
+              "Index": 4,
+              "RefUUID": "357C48CC-B9D4-4ECC-9EEE-ED342E8BE0EF"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0"
+        }
+      }
+    ],
+    "44FE8958-A625-493C-9373-77542E4A4096": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Store",
+        "ObjectTypeID": "Table_LOGICAL",
+        "ObjectTypeDisplayName": "Table_LOGICAL",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Fields": [
+          {
+            "Name": "Store_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Store_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Manager_First_Name",
+            "Type": "STRING",
+            "Length": 45,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Manager_Last_Name",
+            "Type": "STRING",
+            "Length": 45,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Address",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "District",
+            "Type": "STRING",
+            "Length": 20,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "City",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Country",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Postal_Code",
+            "Type": "STRING",
+            "Length": 10,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          }
+        ],
+        "PrimaryKey": {
+          "Name": "",
+          "Fields": [
+            "Store_ID"
+          ]
+        },
+        "Comment": ""
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelOption": {
+          "DimensionalRole": "Unknown",
+          "DataVaultComponent": "Unknown"
+        }
+      }
+    ],
+    "777238B3-B0C6-4A75-90DC-12060EE2B451": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Staff",
+        "ObjectTypeID": "MVDiagramModelObject_Table",
+        "ObjectTypeDisplayName": "MVDiagramModelObject_Table",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "RefUUID": "B62286E0-262F-4C37-A4F7-4E2EAA66F48A",
+        "DisplayMode": "Auto",
+        "Color": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          }
+        },
+        "IsBold": false
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "RefUUID": "B62286E0-262F-4C37-A4F7-4E2EAA66F48A",
+        "DisplayMode": "Auto",
+        "ThemeColor": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          },
+          "UsingThemeColor": false
+        },
+        "IsBold": false
+      }
+    ],
+    "0EB08767-D1F7-4E12-B4B6-9B271EF0348C": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Date",
+        "ObjectTypeID": "Table_LOGICAL",
+        "ObjectTypeDisplayName": "Table_LOGICAL",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Fields": [
+          {
+            "Name": "Date_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Full_Date",
+            "Type": "DATE",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Day_of_Week",
+            "Type": "STRING",
+            "Length": 10,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Day_of_Month",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Week_of_Year",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Month",
+            "Type": "STRING",
+            "Length": 15,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Month_Name",
+            "Type": "STRING",
+            "Length": 15,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Quarter",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Year",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Is_Weekend",
+            "Type": "BOOLEAN",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Is_Holiday",
+            "Type": "BOOLEAN",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          }
+        ],
+        "PrimaryKey": {
+          "Name": "",
+          "Fields": [
+            "Date_Key"
+          ]
+        },
+        "Comment": ""
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelOption": {
+          "DimensionalRole": "Unknown",
+          "DataVaultComponent": "Unknown"
+        }
+      }
+    ],
+    "44F6708D-A9BE-475E-B150-DC4455C1AA76": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Rental_Dim_Film_5",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 0,
+              "Y": 533
+            },
+            {
+              "X": 40,
+              "Y": 266
+            },
+            {
+              "X": 80,
+              "Y": 0
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+            },
+            {
+              "Index": 2,
+              "RefUUID": "67EFDE1E-D3F2-46FD-A0EE-E5B4CF65CB56"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0"
+        }
+      }
+    ],
+    "05EEFAAD-908F-47D1-9430-9A06126BAEEB": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Film",
+        "ObjectTypeID": "Table_LOGICAL",
+        "ObjectTypeDisplayName": "Table_LOGICAL",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Fields": [
+          {
+            "Name": "Film_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Film_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Title",
+            "Type": "STRING",
+            "Length": 255,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Description",
+            "Type": "STRING",
+            "Length": 255,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Release_Year",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Language",
+            "Type": "STRING",
+            "Length": 50,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Original_Language",
+            "Type": "STRING",
+            "Length": 100,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Rental_Duration",
+            "Type": "STRING",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Rental_Rate",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Length",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Replacement_Cost",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Rating",
+            "Type": "STRING",
+            "Length": 10,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Special_Features",
+            "Type": "STRING",
+            "Length": 100,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Category_Name",
+            "Type": "STRING",
+            "Length": 25,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          }
+        ],
+        "PrimaryKey": {
+          "Name": "",
+          "Fields": [
+            "Film_Key"
+          ]
+        },
+        "Comment": ""
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelOption": {
+          "DimensionalRole": "Unknown",
+          "DataVaultComponent": "Unknown"
+        }
+      }
+    ],
+    "147B3E5B-4F1C-4B54-B2F3-ED70E6176878": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Rental_Dim_Date_4",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 180,
+              "Y": 489
+            },
+            {
+              "X": 90,
+              "Y": 244
+            },
+            {
+              "X": 0,
+              "Y": 0
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "E83B891D-01FF-4F94-921B-27E0CFE44F50"
+            },
+            {
+              "Index": 2,
+              "RefUUID": "E76D50B8-FE19-41C4-A50D-E4586F6C62CE"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0"
+        }
+      }
+    ],
+    "67EFDE1E-D3F2-46FD-A0EE-E5B4CF65CB56": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Film",
+        "ObjectTypeID": "MVDiagramModelObject_Table",
+        "ObjectTypeDisplayName": "MVDiagramModelObject_Table",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "RefUUID": "05EEFAAD-908F-47D1-9430-9A06126BAEEB",
+        "DisplayMode": "Auto",
+        "Color": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          }
+        },
+        "IsBold": false
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "RefUUID": "05EEFAAD-908F-47D1-9430-9A06126BAEEB",
+        "DisplayMode": "Auto",
+        "ThemeColor": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          },
+          "UsingThemeColor": false
+        },
+        "IsBold": false
+      }
+    ],
+    "A679D4B3-8239-407E-A577-44F236F32EF0": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Fact_Rental",
+        "ObjectTypeID": "Table_LOGICAL",
+        "ObjectTypeDisplayName": "Table_LOGICAL",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Fields": [
+          {
+            "Name": "Rental_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Date_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Return_Date_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Customer_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Film_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Store_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Staff_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Rental_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Inventory_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Rental_Count",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Rental_Duration_Days",
+            "Type": "STRING",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          }
+        ],
+        "ForeignKeys": [
+          {
+            "Name": "relation_Fact_Rental_Dim_Date_1",
+            "Fields": [
+              "Date_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Date",
+            "ReferencedFields": [
+              "Date_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Customer_2",
+            "Fields": [
+              "Customer_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Customer",
+            "ReferencedFields": [
+              "Customer_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Store_3",
+            "Fields": [
+              "Store_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Store",
+            "ReferencedFields": [
+              "Store_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Date_4",
+            "Fields": [
+              "Return_Date_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Date",
+            "ReferencedFields": [
+              "Date_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Film_5",
+            "Fields": [
+              "Film_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Film",
+            "ReferencedFields": [
+              "Film_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          },
+          {
+            "Name": "relation_Fact_Rental_Dim_Staff_6",
+            "Fields": [
+              "Staff_Key"
+            ],
+            "ReferencedSchema": "default",
+            "ReferencedTable": "Dim_Staff",
+            "ReferencedFields": [
+              "Staff_Key"
+            ],
+            "Comment": "",
+            "SourceCardinality": "NoneRelationship",
+            "TargetCardinality": "NoneRelationship"
+          }
+        ],
+        "PrimaryKey": {
+          "Name": "",
+          "Fields": [
+            "Rental_Key"
+          ]
+        },
+        "Comment": ""
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelOption": {
+          "DimensionalRole": "Unknown",
+          "DataVaultComponent": "Unknown"
+        }
+      }
+    ],
+    "357C48CC-B9D4-4ECC-9EEE-ED342E8BE0EF": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Customer",
+        "ObjectTypeID": "MVDiagramModelObject_Table",
+        "ObjectTypeDisplayName": "MVDiagramModelObject_Table",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "RefUUID": "8E53AB28-1999-49AF-82DD-5537BF3C6879",
+        "DisplayMode": "Auto",
+        "Color": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          }
+        },
+        "IsBold": false
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "RefUUID": "8E53AB28-1999-49AF-82DD-5537BF3C6879",
+        "DisplayMode": "Auto",
+        "ThemeColor": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          },
+          "UsingThemeColor": false
+        },
+        "IsBold": false
+      }
+    ],
+    "E76D50B8-FE19-41C4-A50D-E4586F6C62CE": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Date",
+        "ObjectTypeID": "MVDiagramModelObject_Table",
+        "ObjectTypeDisplayName": "MVDiagramModelObject_Table",
+        "ObjectVersion": "17.0.0001",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "RefUUID": "0EB08767-D1F7-4E12-B4B6-9B271EF0348C",
+        "DisplayMode": "Auto",
+        "Color": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          }
+        },
+        "IsBold": false
+      },
+      {
+        "_VERSION_": "17.0.0001",
+        "RefUUID": "0EB08767-D1F7-4E12-B4B6-9B271EF0348C",
+        "DisplayMode": "Auto",
+        "ThemeColor": {
+          "R": 55,
+          "G": 131,
+          "B": 192,
+          "A": {
+            "Value": 1.0
+          },
+          "UsingThemeColor": false
+        },
+        "IsBold": false
+      }
+    ],
+    "93222C22-DC72-4E99-9B38-E1813FA4EF7B": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "default",
+        "ObjectTypeID": "Schema_LOGICAL",
+        "ObjectTypeDisplayName": "Schema_LOGICAL",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": [
+          "05EEFAAD-908F-47D1-9430-9A06126BAEEB",
+          "0EB08767-D1F7-4E12-B4B6-9B271EF0348C",
+          "8E53AB28-1999-49AF-82DD-5537BF3C6879",
+          "B62286E0-262F-4C37-A4F7-4E2EAA66F48A",
+          "44FE8958-A625-493C-9373-77542E4A4096",
+          "A679D4B3-8239-407E-A577-44F236F32EF0",
+          "8171D282-5338-4B7A-B0A7-A54450A7F79C"
+        ]
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Name": "default",
+        "Tables": [
+          {
+            "Name": "Dim_Film",
+            "RefUUID": "05EEFAAD-908F-47D1-9430-9A06126BAEEB"
+          },
+          {
+            "Name": "Dim_Date",
+            "RefUUID": "0EB08767-D1F7-4E12-B4B6-9B271EF0348C"
+          },
+          {
+            "Name": "Dim_Customer",
+            "RefUUID": "8E53AB28-1999-49AF-82DD-5537BF3C6879"
+          },
+          {
+            "Name": "Dim_Staff",
+            "RefUUID": "B62286E0-262F-4C37-A4F7-4E2EAA66F48A"
+          },
+          {
+            "Name": "Dim_Store",
+            "RefUUID": "44FE8958-A625-493C-9373-77542E4A4096"
+          },
+          {
+            "Name": "Fact_Rental",
+            "RefUUID": "A679D4B3-8239-407E-A577-44F236F32EF0"
+          },
+          {
+            "Name": "Fact_Payment",
+            "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C"
+          }
+        ]
+      }
+    ],
+    "B3364373-9B2E-4D0D-949A-555611BCA1EC": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "MVWorkspace",
+        "ObjectTypeID": "MVWorkspace",
+        "ObjectTypeDisplayName": "MVWorkspace",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "DiagramDefaultPaperType": "A4_Landscape",
+        "DiagramDefaultPaperSize": {
+          "Width": 1753,
+          "Height": 1240
+        }
+      }
+    ],
+    "E213D14F-D695-46E4-9E69-AF73CBAEA542": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "LOGICAL",
+        "ObjectTypeID": "Model",
+        "ObjectTypeDisplayName": "Model",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": [
+          "BAB245EB-49E2-4EF7-A192-AA0BC0D63711"
+        ]
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Name": "LOGICAL",
+        "DefaultSchema": "93222C22-DC72-4E99-9B38-E1813FA4EF7B",
+        "CaseSensitive": true,
+        "CreateTime": 1771915160,
+        "ModifyTime": 1771921921
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelingMethod": 0,
+        "Remarks": ""
+      }
+    ],
+    "C012CA18-415D-4E07-88C1-95932F627463": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "relation_Fact_Payment_Dim_Staff_2",
+        "ObjectTypeID": "MVDiagramShape_Relation",
+        "ObjectTypeDisplayName": "MVDiagramShape_Relation",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "LineCommon": {
+          "Vertices": [
+            {
+              "X": 20,
+              "Y": 0
+            },
+            {
+              "X": 0,
+              "Y": 114
+            },
+            {
+              "X": 35,
+              "Y": 229
+            },
+            {
+              "X": 70,
+              "Y": 274
+            },
+            {
+              "X": 50,
+              "Y": 319
+            }
+          ],
+          "Color": {
+            "R": 204,
+            "G": 204,
+            "B": 204,
+            "A": {
+              "Value": 1.0
+            },
+            "UsingThemeColor": true
+          },
+          "LineWidth": 1,
+          "BeginOffset": 0,
+          "EndOffset": 0,
+          "CapStyle": "Butt",
+          "DashStyle": "None",
+          "JoinStyle": "Miter",
+          "AsConnector": true,
+          "ShowName": true,
+          "NamePosition": "Begin",
+          "ConnectInfos": [
+            {
+              "Index": 0,
+              "RefUUID": "1548F962-1D61-4863-811B-FCE739EFEE4A"
+            },
+            {
+              "Index": 4,
+              "RefUUID": "777238B3-B0C6-4A75-90DC-12060EE2B451"
+            }
+          ]
+        },
+        "ArrowCommon": {
+          "BeginStyle": "None",
+          "EndStyle": "None"
+        },
+        "ConnectorCommon": {
+          "Type": "Elbow",
+          "VertexMode": "AutoArrange",
+          "StartAxis": "Horizontal"
+        },
+        "RelationCommon": {
+          "OldVersion": false,
+          "Visible": true,
+          "RefUUID": "8171D282-5338-4B7A-B0A7-A54450A7F79C"
+        }
+      }
+    ],
+    "B62286E0-262F-4C37-A4F7-4E2EAA66F48A": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "Dim_Staff",
+        "ObjectTypeID": "Table_LOGICAL",
+        "ObjectTypeDisplayName": "Table_LOGICAL",
+        "ObjectVersion": "17.2.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": []
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Fields": [
+          {
+            "Name": "Staff_Key",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": false,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Staff_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "First_Name",
+            "Type": "STRING",
+            "Length": 45,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Last_Name",
+            "Type": "STRING",
+            "Length": 45,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Email",
+            "Type": "STRING",
+            "Length": 100,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Store_ID",
+            "Type": "NUMBER",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Active",
+            "Type": "BOOLEAN",
+            "Length": 0,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          },
+          {
+            "Name": "Username",
+            "Type": "STRING",
+            "Length": 40,
+            "Decimals": 0,
+            "IsNullable": true,
+            "DefaultType": "None",
+            "DefaultValue": "",
+            "Comment": ""
+          }
+        ],
+        "PrimaryKey": {
+          "Name": "",
+          "Fields": [
+            "Staff_Key"
+          ]
+        },
+        "Comment": ""
+      },
+      {
+        "_VERSION_": "17.2.0000",
+        "ModelOption": {
+          "DimensionalRole": "Unknown",
+          "DataVaultComponent": "Unknown"
+        }
+      }
+    ],
+    "BAB245EB-49E2-4EF7-A192-AA0BC0D63711": [
+      {
+        "_META_": true,
+        "_VERSION_": "",
+        "ObjectName": "LOGICAL",
+        "ObjectTypeID": "Server_LOGICAL",
+        "ObjectTypeDisplayName": "Server_LOGICAL",
+        "ObjectVersion": "17.0.0000",
+        "ResourceUUIDs": [],
+        "ChildObjectUUIDs": [
+          "93222C22-DC72-4E99-9B38-E1813FA4EF7B"
+        ]
+      },
+      {
+        "_VERSION_": "17.0.0000",
+        "Name": "LOGICAL",
+        "ServerVersion": 90599,
+        "ServerVersionStr": ""
+      }
+    ]
+  },
+  "ResourcesData": {}
+}

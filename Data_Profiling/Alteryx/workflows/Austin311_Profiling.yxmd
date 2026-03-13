@@ -1,0 +1,1248 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2025.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>\t</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Austin_311_Public_Data_Final_new.tsv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Service Request (SR) Number" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="SR Description" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Method Received" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="SR Status" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Status Change Date" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Created Date" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Last Update Date" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Close Date" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="SR Location" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Street Number" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Street Name" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="City" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Zip Code" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="County" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="State Plane X Coordinate" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="State Plane Y Coordinate" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Latitude Coordinate" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Longitude Coordinate" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="(Latitude.Longitude)" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Council District" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Map Page" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Map Tile" size="254" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="354" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;Austin_311_Public_Data_Final_new.tsv&quot;" field="Source_File_Name" size="64" type="String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Source_File_Name = "Austin_311_Public_Data_Final_new.tsv"
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AutoField.AutoField">
+        <Position x="486" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields>
+            <Field field="Service Request (SR) Number" selected="True" />
+            <Field field="SR Description" selected="True" />
+            <Field field="Method Received" selected="True" />
+            <Field field="SR Status" selected="True" />
+            <Field field="Status Change Date" selected="True" />
+            <Field field="Created Date" selected="True" />
+            <Field field="Last Update Date" selected="True" />
+            <Field field="Close Date" selected="True" />
+            <Field field="SR Location" selected="True" />
+            <Field field="Street Number" selected="True" />
+            <Field field="Street Name" selected="True" />
+            <Field field="City" selected="True" />
+            <Field field="Zip Code" selected="True" />
+            <Field field="County" selected="True" />
+            <Field field="State Plane X Coordinate" selected="True" />
+            <Field field="State Plane Y Coordinate" selected="True" />
+            <Field field="Latitude Coordinate" selected="True" />
+            <Field field="Longitude Coordinate" selected="True" />
+            <Field field="(Latitude.Longitude)" selected="True" />
+            <Field field="Council District" selected="True" />
+            <Field field="Map Page" selected="True" />
+            <Field field="Map Tile" selected="True" />
+            <Field field="Source_File_Name" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </Fields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Service Request (SR) Number" size="11" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="SR Description" size="51" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Method Received" size="18" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="SR Status" size="30" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Status Change Date" size="22" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="Created Date" size="22" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="Last Update Date" size="20" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="Close Date" size="22" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="SR Location" size="91" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Street Number" size="8" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="Street Name" size="68" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="City" size="15" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="V_String" />
+            <Field name="Zip Code" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="Double" />
+            <Field name="County" size="10" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="State Plane X Coordinate" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="Double" />
+            <Field name="State Plane Y Coordinate" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="Double" />
+            <Field name="Latitude Coordinate" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="Double" />
+            <Field name="Longitude Coordinate" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="Double" />
+            <Field name="(Latitude.Longitude)" size="27" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="Council District" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="Double" />
+            <Field name="Map Page" size="4" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="Map Tile" size="4" source="File: C:\Users\Aravind Ravi\Desktop\Austin_311_Public_Data_Final_new.tsv" type="String" />
+            <Field name="sr_department_desc" source="Formula: Null()" type="Bool" />
+            <Field name="Source_File_Name" size="36" source="Formula: &quot;Austin_311_Public_Data_Final_new.tsv&quot;" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAutoField" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1158" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Service Request (SR) Number" selected="True" />
+            <SelectField field="SR Description" selected="True" />
+            <SelectField field="Method Received" selected="True" />
+            <SelectField field="SR Status" selected="True" />
+            <SelectField field="Close Date" selected="False" type="Date" size="10" />
+            <SelectField field="SR Location" selected="True" />
+            <SelectField field="Street Number" selected="True" />
+            <SelectField field="Street Name" selected="True" />
+            <SelectField field="City" selected="True" />
+            <SelectField field="Zip Code" selected="True" />
+            <SelectField field="County" selected="True" />
+            <SelectField field="State Plane X Coordinate" selected="True" />
+            <SelectField field="State Plane Y Coordinate" selected="True" />
+            <SelectField field="Latitude Coordinate" selected="True" />
+            <SelectField field="Longitude Coordinate" selected="True" />
+            <SelectField field="(Latitude.Longitude)" selected="True" />
+            <SelectField field="Council District" selected="True" />
+            <SelectField field="Map Page" selected="True" />
+            <SelectField field="Map Tile" selected="True" />
+            <SelectField field="sr_department_desc" selected="True" />
+            <SelectField field="Source_File_Name" selected="True" />
+            <SelectField field="CloseDate_Str" selected="True" rename="Closed_Date" type="Date" size="10" />
+            <SelectField field="Status_Change_Date_Out" selected="True" rename="Status_Date_Change" />
+            <SelectField field="Created_Date_Out" selected="True" rename="Created_Date" />
+            <SelectField field="Last_Updated_Date_Out" selected="True" rename="Last_Updated_Date" />
+            <SelectField field="Close_Date" selected="False" type="DateTime" size="19" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="606" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>Close Date</InputFieldName>
+          <Language>English</Language>
+          <Format>%m/%d/%Y %I:%M:%S %p</Format>
+          <OutputFieldName>CloseDate_DT</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert Close Date From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="738" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="True" />
+          <InputFieldName>CloseDate_DT</InputFieldName>
+          <Language>English</Language>
+          <Format>yyyy-MM-dd</Format>
+          <OutputFieldName>CloseDate_Str</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert CloseDate_DT To:
+yyyy-MM-dd</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="17">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1338" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_559692ff3a3743b28d000f7061226698~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="174" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_6f5013a7d13f4dda8f5cd156235396e6~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="858" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>Status Change Date</InputFieldName>
+          <Language>English</Language>
+          <Format>%m/%d/%Y %I:%M:%S %p</Format>
+          <OutputFieldName>Status_Change_Date_Out</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert Status Change Date From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="990" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>Created Date</InputFieldName>
+          <Language>English</Language>
+          <Format>%d/%m/%Y %I:%M:%S %p</Format>
+          <OutputFieldName>Created_Date_Out</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert Created Date From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="1086" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>Last Update Date</InputFieldName>
+          <Language>English</Language>
+          <Format>%m/%d/%Y %I:%M:%S %p</Format>
+          <OutputFieldName>Last_Updated_Date_Out</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert Last Update Date From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="25">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="234" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="Null()" field="sr_department_desc" size="2147483647" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[sr_department_desc = Null()
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings>
+        <Position x="498" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Select Fields">Service Request (SR) Number=True,SR Description=True,Method Received=True,SR Status=True,Status Change Date=True,Created Date=True,Last Update Date=True,Close Date=True,SR Location=True,Street Number=True,Street Name=True,City=True,Zip Code=True,County=True,State Plane X Coordinate=True,State Plane Y Coordinate=True,Latitude Coordinate=True,Longitude Coordinate=True,(Latitude.Longitude)=True,Council District=True,Map Page=True,Map Tile=True,sr_department_desc=True,Source_File_Name=True</Value>
+          <Value name="Sample Data">False</Value>
+          <Value name="Number">True</Value>
+          <Value name="NNumber">5000</Value>
+          <Value name="Percent">False</Value>
+          <Value name="NPercent">10</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings Macro="Predictive Tools\Field_Summary_Report.yxmc" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="570" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_649b607152d8435fa893a98c8cb82800~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerRender.PortfolioComposerRender">
+        <Position x="846" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFileType />
+          <OutputFile>C:\Users\Aravind Ravi\Desktop\Alteryx\Field_Summary_Report.pdf</OutputFile>
+          <BatchMode value="False" />
+          <DataField>Layout</DataField>
+          <Separator>Continuous</Separator>
+          <EmbedDependencies value="False" />
+          <ShowHeader value="False" />
+          <ShowFooter value="False" />
+          <PdfCefOutput value="False" />
+          <PortraitMode value="True" />
+          <PaperType Width="612" Height="792" Left="36" Right="36" Top="36" Bottom="36" />
+          <DefaultStyles>
+            <Style Name="TextStyle" FontName="Arial" FontSize="14" Justify="Left" ForeColor="#000000" Locale="1033" />
+          </DefaultStyles>
+          <PNGResolution>1</PNGResolution>
+          <PNGLargerAction>squeeze</PNGLargerAction>
+          <PNGLargerThanPageChoice>warning</PNGLargerThanPageChoice>
+          <PNGTransparentBG value="False" />
+          <PNGBackColor value="#ffffff" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerRenderPlugin" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerTable.PortfolioComposerTable">
+        <Position x="606" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TableMode>Basic</TableMode>
+          <GroupingFields orderChanged="False" />
+          <Width>100%</Width>
+          <ShowHeader value="True" />
+          <ShowBarGraph value="False" />
+          <TableFields orderChanged="False">
+            <Field name="Name" selected="True" Alignment="Left" />
+            <Field name="Field Category" selected="True" Alignment="Left" />
+            <Field name="Min" selected="True" Alignment="Left" />
+            <Field name="Max" selected="True" Alignment="Left" />
+            <Field name="Median" selected="True" Alignment="Right" />
+            <Field name="Std. Dev." selected="True" Alignment="Right" />
+            <Field name="Percent Missing" selected="True" Alignment="Right" />
+            <Field name="Unique Values" selected="True" Alignment="Right" />
+            <Field name="Mean" selected="True" Alignment="Right" />
+            <Field name="Remarks" selected="True" Alignment="Left" />
+            <Field name="Layout" selected="False" />
+            <Field name="Shortest_Value" selected="False" />
+            <Field name="Longest_Value" selected="False" />
+            <Field name="MinValueCount" selected="False" />
+            <Field name="MaxValueCount" selected="False" />
+            <Field name="Latest Date" selected="False" />
+            <Field name="Earliest Date" selected="False" />
+            <Field name="Interval" selected="False" />
+            <Field name="ObjType" selected="False" />
+            <Field name="Avg_AreaSqMi" selected="False" />
+            <Field name="Avg_LengthMi" selected="False" />
+            <Field name="Avg_NumPoints" selected="False" />
+            <Field name="*Unknown" selected="False" />
+          </TableFields>
+          <TableStyles>
+            <Style Name="Data" Font="Arial" Size="8" TextColor="#000000" BackColor="#ffffff" AltColor="#f0f0f0" RowGroup="1" />
+            <Style Name="Header" Font="Arial" Size="10" TextColor="#000000" BackColor="#dbdbdb" />
+            <Style Name="Borders" Width="1" DataColor="#000000" HeaderColor="#000000" RowBorder="None" BasicColBorder="Default (Use Per Column Setting)" />
+            <Style Name="Table" CellPadding="0" ColumnPadding="0" TableBorder="true" Width="1" BorderColor="#000000" />
+          </TableStyles>
+          <StyleRules />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Basic Table</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerTablePlugin" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="PortfolioPluginsGui.ComposerLayout.PortfolioComposerLayout">
+        <Position x="726" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupingMode>PerRecord</GroupingMode>
+          <PreserveSourceFields value="False" />
+          <Orientation>V</Orientation>
+          <Separator>Continuous</Separator>
+          <Width>100%</Width>
+          <Height />
+          <BorderStyle Enabled="false" Color="#000000" Width="2" />
+          <SeparatorStyle Enabled="false" Color="#000000" Width="1" />
+          <Padding>0</Padding>
+          <LayoutFields orderChanged="False">
+            <Field name="Table" selected="True" Alignment="Center" />
+          </LayoutFields>
+          <MergeIntoTable value="False" />
+          <SectionNameForGroup />
+          <SectionNameForAllRecords />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Vertical Layout
+Each Individual Record</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="PortfolioPluginsEngine.dll" EngineDllEntryPoint="AlteryxPortfolioComposerLayoutPlugin" />
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="174" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="SR Description" />
+            <Field field="Method Received" />
+            <Field field="SR Status" />
+            <Field field="Status Change Date" />
+            <Field field="Created Date" />
+            <Field field="Last Update Date" />
+            <Field field="Close Date" />
+            <Field field="SR Location" />
+            <Field field="Street Number" />
+            <Field field="Street Name" />
+            <Field field="City" />
+            <Field field="Zip Code" />
+            <Field field="County" />
+            <Field field="State Plane X Coordinate" />
+            <Field field="State Plane Y Coordinate" />
+            <Field field="Latitude Coordinate" />
+            <Field field="Longitude Coordinate" />
+            <Field field="(Latitude.Longitude)" />
+            <Field field="Council District" />
+            <Field field="Map Page" />
+            <Field field="Map Tile" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Service Request (SR) Number" selected="False" />
+            <Field field="SR Description" selected="True" />
+            <Field field="Method Received" selected="True" />
+            <Field field="SR Status" selected="True" />
+            <Field field="Status Change Date" selected="True" />
+            <Field field="Created Date" selected="True" />
+            <Field field="Last Update Date" selected="True" />
+            <Field field="Close Date" selected="True" />
+            <Field field="SR Location" selected="True" />
+            <Field field="Street Number" selected="True" />
+            <Field field="Street Name" selected="True" />
+            <Field field="City" selected="True" />
+            <Field field="Zip Code" selected="True" />
+            <Field field="County" selected="True" />
+            <Field field="State Plane X Coordinate" selected="True" />
+            <Field field="State Plane Y Coordinate" selected="True" />
+            <Field field="Latitude Coordinate" selected="True" />
+            <Field field="Longitude Coordinate" selected="True" />
+            <Field field="(Latitude.Longitude)" selected="True" />
+            <Field field="Council District" selected="True" />
+            <Field field="Map Page" selected="True" />
+            <Field field="Map Tile" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="31">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="282" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>IsNull([Value]) 
+OR Length(Trim(ToString([Value]))) = 0
+OR UpperCase(Trim(ToString([Value]))) IN ("NULL","N/A","NA","NONE","UNKNOWN")</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>IsNull([Value]) 
+OR Length(Trim(ToString([Value]))) = 0
+OR UpperCase(Trim(ToStri...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="32">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="414" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="SR Description" action="CountNull" rename="CountNull_SR Description" />
+            <SummarizeField field="Method Received" action="CountNull" rename="CountNull_Method Received" />
+            <SummarizeField field="SR Status" action="CountNull" rename="CountNull_SR Status" />
+            <SummarizeField field="Status Change Date" action="CountNull" rename="CountNull_Status Change Date" />
+            <SummarizeField field="Created Date" action="CountNull" rename="CountNull_Created Date" />
+            <SummarizeField field="Last Update Date" action="CountNull" rename="CountNull_Last Update Date" />
+            <SummarizeField field="Close Date" action="CountNull" rename="CountNull_Close Date" />
+            <SummarizeField field="SR Location" action="CountNull" rename="CountNull_SR Location" />
+            <SummarizeField field="Street Number" action="CountNull" rename="CountNull_Street Number" />
+            <SummarizeField field="Street Name" action="CountNull" rename="CountNull_Street Name" />
+            <SummarizeField field="City" action="CountNull" rename="CountNull_City" />
+            <SummarizeField field="Zip Code" action="CountNull" rename="CountNull_Zip Code" />
+            <SummarizeField field="County" action="CountNull" rename="CountNull_County" />
+            <SummarizeField field="State Plane X Coordinate" action="CountNull" rename="CountNull_State Plane X Coordinate" />
+            <SummarizeField field="State Plane Y Coordinate" action="CountNull" rename="CountNull_State Plane Y Coordinate" />
+            <SummarizeField field="Latitude Coordinate" action="CountNull" rename="CountNull_Latitude Coordinate" />
+            <SummarizeField field="Longitude Coordinate" action="CountNull" rename="CountNull_Longitude Coordinate" />
+            <SummarizeField field="(Latitude.Longitude)" action="CountNull" rename="CountNull_(Latitude.Longitude)" />
+            <SummarizeField field="Council District" action="CountNull" rename="CountNull_Council District" />
+            <SummarizeField field="Map Page" action="CountNull" rename="CountNull_Map Page" />
+            <SummarizeField field="Map Tile" action="CountNull" rename="CountNull_Map Tile" />
+            <SummarizeField field="Name" action="CountNull" rename="CountNull_Name" />
+            <SummarizeField field="Value" action="CountNull" rename="CountNull_Value" />
+            <SummarizeField field="SR Description" action="CountDistinct" rename="CountDistinct_SR Description" />
+            <SummarizeField field="Method Received" action="CountDistinct" rename="CountDistinct_Method Received" />
+            <SummarizeField field="SR Status" action="CountDistinct" rename="CountDistinct_SR Status" />
+            <SummarizeField field="Status Change Date" action="CountDistinct" rename="CountDistinct_Status Change Date" />
+            <SummarizeField field="Created Date" action="CountDistinct" rename="CountDistinct_Created Date" />
+            <SummarizeField field="Last Update Date" action="CountDistinct" rename="CountDistinct_Last Update Date" />
+            <SummarizeField field="Close Date" action="CountDistinct" rename="CountDistinct_Close Date" />
+            <SummarizeField field="SR Location" action="CountDistinct" rename="CountDistinct_SR Location" />
+            <SummarizeField field="Street Number" action="CountDistinct" rename="CountDistinct_Street Number" />
+            <SummarizeField field="Street Name" action="CountDistinct" rename="CountDistinct_Street Name" />
+            <SummarizeField field="City" action="CountDistinct" rename="CountDistinct_City" />
+            <SummarizeField field="Zip Code" action="CountDistinct" rename="CountDistinct_Zip Code" />
+            <SummarizeField field="County" action="CountDistinct" rename="CountDistinct_County" />
+            <SummarizeField field="State Plane X Coordinate" action="CountDistinct" rename="CountDistinct_State Plane X Coordinate" />
+            <SummarizeField field="State Plane Y Coordinate" action="CountDistinct" rename="CountDistinct_State Plane Y Coordinate" />
+            <SummarizeField field="Latitude Coordinate" action="CountDistinct" rename="CountDistinct_Latitude Coordinate" />
+            <SummarizeField field="Longitude Coordinate" action="CountDistinct" rename="CountDistinct_Longitude Coordinate" />
+            <SummarizeField field="(Latitude.Longitude)" action="CountDistinct" rename="CountDistinct_(Latitude.Longitude)" />
+            <SummarizeField field="Council District" action="CountDistinct" rename="CountDistinct_Council District" />
+            <SummarizeField field="Map Page" action="CountDistinct" rename="CountDistinct_Map Page" />
+            <SummarizeField field="Map Tile" action="CountDistinct" rename="CountDistinct_Map Tile" />
+            <SummarizeField field="Name" action="CountDistinct" rename="CountDistinct_Name" />
+            <SummarizeField field="Value" action="CountDistinct" rename="CountDistinct_Value" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="33">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="546" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_88a7af9c0ad74b51aa9f6c3b362ffd6f~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="43">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1566" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_a2116471966d48c6970ee9ec70ed3a16~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="1590" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="25">C:\Users\Aravind Ravi\Desktop\Alteryx\AravindRavi_AlteryxA4P2_Output.xlsx|||Sheet1</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <MipTenantId />
+            <PreserveFormat>False</PreserveFormat>
+            <MipSensitivity />
+            <UNCLocal>False</UNCLocal>
+            <SkipFieldNames>False</SkipFieldNames>
+            <SuppressBlankFile>False</SuppressBlankFile>
+            <OutputOption>Create</OutputOption>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>AravindRavi_AlteryxA4P2_Output.xlsx
+Query=Sheet1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+    <Node ToolID="44">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="726" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_3394b42b78064c8f89a2470f4ea76145~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Report</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="38">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1446" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="'stageload'" field="DI_Created_By" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[DI_Created_By = 'stageload'
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="41">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1686" y="450" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_16e3d0eca9584efe8572efdf1aea6133~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="39">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1386" y="378" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="GetEnvironmentVariable(&quot;USERNAME&quot;)" field="DI_Created_By_Dynamic" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[DI_Created_By_Dynamic = GetEnvironmentVariable("USERNAME")
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="37">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+        <Position x="1338" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldName>Landing_Row_Id</FieldName>
+          <StartValue>1</StartValue>
+          <FieldType>Int32</FieldType>
+          <FieldSize>6</FieldSize>
+          <Position>0</Position>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+    </Node>
+    <Node ToolID="42">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1242" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="DateTimeNow()" field="DI_Created_Date" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[DI_Created_Date = DateTimeNow()
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="29">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="209" y="425" width="229" height="193" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Unique SR Number Check</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Unique SR Number Check</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="26">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+            <Position x="234" y="498" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <UniqueFields>
+                <Field field="Service Request (SR) Number" />
+              </UniqueFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+        </Node>
+        <Node ToolID="27">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="354" y="474" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_1f13bfadc7c44901b84c1a7401367f5e~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="28">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="354" y="534" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_f7f1d44c3ddd49448d897c6bfdb9ba6d~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="197" y="629" width="253" height="133" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Basic Data Profiling Container</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Basic Data Profiling Container</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="5">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BasicDataProfile.BasicDataProfile">
+            <Position x="222" y="678" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Limit_UniqueCount>10000</Limit_UniqueCount>
+              <Limit_UniqueValuesSize>1000</Limit_UniqueValuesSize>
+              <IsMetric value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBasicDataProfile" />
+        </Node>
+        <Node ToolID="6">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="366" y="678" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Users\ARAVIN~1\AppData\Local\Temp\Alteryx\Engine_5592_2b4f5ab12d6e4e798aff87f6380554a8_\Engine_5592_2be8119dfb9c46ee80e6850701a4e063~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="26" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="30" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="7" Connection="Field Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="42" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Output" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="Output" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="21" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Reports" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="44" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="30" Connection="Output" />
+      <Destination ToolID="31" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="31" Connection="True" />
+      <Destination ToolID="32" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="32" Connection="Output" />
+      <Destination ToolID="33" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="38" Connection="Output" />
+      <Destination ToolID="23" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="38" Connection="Output" />
+      <Destination ToolID="43" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="39" Connection="Output" />
+      <Destination ToolID="41" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="37" Connection="Output" />
+      <Destination ToolID="38" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="37" Connection="Output" />
+      <Destination ToolID="39" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="42" Connection="Output" />
+      <Destination ToolID="37" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Unique" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="26" Connection="Duplicates" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Ravi_Aravind_Auston_A4_Part2</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="d87ebc34-aa1c-43e7-871b-6e72606b4861" />
+      <Telemetry>
+        <PreviousWorkflowId value="1b02fd02-11bc-4f2a-aef8-858b8fdb7431" />
+        <OriginWorkflowId value="1b02fd02-11bc-4f2a-aef8-858b8fdb7431" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
