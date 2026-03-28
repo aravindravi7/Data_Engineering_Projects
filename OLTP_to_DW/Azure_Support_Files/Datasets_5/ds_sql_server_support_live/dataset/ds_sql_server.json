@@ -1,0 +1,54 @@
+{
+    "name": "ds_sql_server",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_azure_sql_db",
+            "type": "LinkedServiceReference",
+            "parameters": {
+                "server_name": {
+                    "value": "@dataset().server_name",
+                    "type": "Expression"
+                },
+                "database_name": {
+                    "value": "@dataset().database_name",
+                    "type": "Expression"
+                },
+                "user_name": {
+                    "value": "@dataset().user_name",
+                    "type": "Expression"
+                }
+            }
+        },
+        "parameters": {
+            "schema_name": {
+                "type": "string",
+                "defaultValue": "chinook"
+            },
+            "table_name": {
+                "type": "string"
+            },
+            "server_name": {
+                "type": "string"
+            },
+            "database_name": {
+                "type": "string"
+            },
+            "user_name": {
+                "type": "string"
+            }
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [],
+        "typeProperties": {
+            "schema": {
+                "value": "@dataset().schema_name",
+                "type": "Expression"
+            },
+            "table": {
+                "value": "@dataset().table_name",
+                "type": "Expression"
+            }
+        }
+    }
+}

@@ -1,0 +1,809 @@
+{
+    "$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "factoryName": {
+            "type": "string",
+            "metadata": "Data Factory name",
+            "defaultValue": "damg7370chinookadf"
+        },
+        "ls_keyvault_properties_typeProperties_baseUrl": {
+            "type": "string",
+            "defaultValue": "https://damg7370chinookkv.vault.azure.net/"
+        },
+        "ls_blob_storage_properties_typeProperties_serviceEndpoint": {
+            "type": "string",
+            "defaultValue": "https://damg7370chinookstore.blob.core.windows.net/"
+        },
+        "ls_blob_storage_sas_sasUri": {
+            "type": "secureString",
+            "metadata": "Secure string for 'sasUri' of 'ls_blob_storage_sas'"
+        },
+        "ls_azure_sql_db_properties_typeProperties_server": {
+            "type": "string",
+            "defaultValue": "@{linkedService().server_name}"
+        },
+        "ls_azure_sql_db_properties_typeProperties_database": {
+            "type": "string",
+            "defaultValue": "@{linkedService().database_name}"
+        },
+        "ls_azure_sql_db_properties_typeProperties_userName": {
+            "type": "string",
+            "defaultValue": "@{linkedService().user_name}"
+        },
+        "ls_snowflake_properties_typeProperties_database": {
+            "type": "string",
+            "defaultValue": "@{linkedService().database}"
+        },
+        "ls_snowflake_properties_typeProperties_role": {
+            "type": "string",
+            "defaultValue": "@{linkedService().role}"
+        },
+        "ls_snowflake_properties_typeProperties_host": {
+            "type": "string",
+            "defaultValue": "@{linkedService().host}"
+        }
+    },
+    "variables": {
+        "factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+    },
+    "resources": [
+        {
+            "name": "[concat(parameters('factoryName'), '/ls_keyvault')]",
+            "type": "Microsoft.DataFactory/factories/linkedServices",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "annotations": [],
+                "type": "AzureKeyVault",
+                "typeProperties": {
+                    "baseUrl": "[parameters('ls_keyvault_properties_typeProperties_baseUrl')]"
+                }
+            },
+            "dependsOn": []
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ls_blob_storage')]",
+            "type": "Microsoft.DataFactory/factories/linkedServices",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "annotations": [],
+                "type": "AzureBlobStorage",
+                "typeProperties": {
+                    "serviceEndpoint": "[parameters('ls_blob_storage_properties_typeProperties_serviceEndpoint')]",
+                    "accountKind": "StorageV2"
+                }
+            },
+            "dependsOn": []
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ls_blob_storage_sas')]",
+            "type": "Microsoft.DataFactory/factories/linkedServices",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "annotations": [],
+                "type": "AzureBlobStorage",
+                "typeProperties": {
+                    "sasUri": "[parameters('ls_blob_storage_sas_sasUri')]"
+                }
+            },
+            "dependsOn": []
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ls_azure_sql_db')]",
+            "type": "Microsoft.DataFactory/factories/linkedServices",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "parameters": {
+                    "server_name": {
+                        "type": "string"
+                    },
+                    "database_name": {
+                        "type": "string"
+                    },
+                    "user_name": {
+                        "type": "string"
+                    }
+                },
+                "annotations": [],
+                "type": "AzureSqlDatabase",
+                "typeProperties": {
+                    "server": "[parameters('ls_azure_sql_db_properties_typeProperties_server')]",
+                    "database": "[parameters('ls_azure_sql_db_properties_typeProperties_database')]",
+                    "encrypt": "mandatory",
+                    "trustServerCertificate": false,
+                    "authenticationType": "SQL",
+                    "userName": "[parameters('ls_azure_sql_db_properties_typeProperties_userName')]",
+                    "password": {
+                        "type": "AzureKeyVaultSecret",
+                        "store": {
+                            "referenceName": "ls_keyvault",
+                            "type": "LinkedServiceReference"
+                        },
+                        "secretName": "sql-server-password"
+                    }
+                }
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/linkedServices/ls_keyvault')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ls_snowflake')]",
+            "type": "Microsoft.DataFactory/factories/linkedServices",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "parameters": {
+                    "account_name": {
+                        "type": "string"
+                    },
+                    "database": {
+                        "type": "string"
+                    },
+                    "warehouse": {
+                        "type": "string"
+                    },
+                    "user_name": {
+                        "type": "string"
+                    },
+                    "role": {
+                        "type": "string"
+                    },
+                    "host": {
+                        "type": "string"
+                    }
+                },
+                "annotations": [],
+                "type": "SnowflakeV2",
+                "typeProperties": {
+                    "authenticationType": "Basic",
+                    "accountIdentifier": "@{linkedService().account_name}",
+                    "user": "@{linkedService().user_name}",
+                    "database": "[parameters('ls_snowflake_properties_typeProperties_database')]",
+                    "warehouse": "@{linkedService().warehouse}",
+                    "role": "[parameters('ls_snowflake_properties_typeProperties_role')]",
+                    "host": "[parameters('ls_snowflake_properties_typeProperties_host')]",
+                    "password": {
+                        "type": "AzureKeyVaultSecret",
+                        "store": {
+                            "referenceName": "ls_keyvault",
+                            "type": "LinkedServiceReference"
+                        },
+                        "secretName": "snowflake-password"
+                    },
+                    "useUtcTimestamps": false
+                },
+                "version": "1.1"
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/linkedServices/ls_keyvault')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ds_parquet')]",
+            "type": "Microsoft.DataFactory/factories/datasets",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "linkedServiceName": {
+                    "referenceName": "ls_blob_storage",
+                    "type": "LinkedServiceReference"
+                },
+                "parameters": {
+                    "container_name": {
+                        "type": "string"
+                    },
+                    "directory_name": {
+                        "type": "string"
+                    },
+                    "file_name": {
+                        "type": "string"
+                    }
+                },
+                "annotations": [],
+                "type": "Parquet",
+                "typeProperties": {
+                    "location": {
+                        "type": "AzureBlobStorageLocation",
+                        "fileName": {
+                            "value": "@dataset().file_name",
+                            "type": "Expression"
+                        },
+                        "folderPath": {
+                            "value": "@dataset().directory_name",
+                            "type": "Expression"
+                        },
+                        "container": {
+                            "value": "@dataset().container_name",
+                            "type": "Expression"
+                        }
+                    },
+                    "compressionCodec": "snappy"
+                },
+                "schema": []
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/linkedServices/ls_blob_storage')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ds_sql_server')]",
+            "type": "Microsoft.DataFactory/factories/datasets",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "linkedServiceName": {
+                    "referenceName": "ls_azure_sql_db",
+                    "type": "LinkedServiceReference",
+                    "parameters": {
+                        "server_name": {
+                            "value": "@dataset().server_name",
+                            "type": "Expression"
+                        },
+                        "database_name": {
+                            "value": "@dataset().database_name",
+                            "type": "Expression"
+                        },
+                        "user_name": {
+                            "value": "@dataset().user_name",
+                            "type": "Expression"
+                        }
+                    }
+                },
+                "parameters": {
+                    "schema_name": {
+                        "type": "string",
+                        "defaultValue": "chinook"
+                    },
+                    "table_name": {
+                        "type": "string"
+                    },
+                    "server_name": {
+                        "type": "string"
+                    },
+                    "database_name": {
+                        "type": "string"
+                    },
+                    "user_name": {
+                        "type": "string"
+                    }
+                },
+                "annotations": [],
+                "type": "AzureSqlTable",
+                "schema": [],
+                "typeProperties": {
+                    "schema": {
+                        "value": "@dataset().schema_name",
+                        "type": "Expression"
+                    },
+                    "table": {
+                        "value": "@dataset().table_name",
+                        "type": "Expression"
+                    }
+                }
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/linkedServices/ls_azure_sql_db')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ds_snowflake_stage')]",
+            "type": "Microsoft.DataFactory/factories/datasets",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "linkedServiceName": {
+                    "referenceName": "ls_snowflake",
+                    "type": "LinkedServiceReference",
+                    "parameters": {
+                        "account_name": {
+                            "value": "@dataset().account_name",
+                            "type": "Expression"
+                        },
+                        "database": {
+                            "value": "@dataset().database",
+                            "type": "Expression"
+                        },
+                        "warehouse": {
+                            "value": "@dataset().warehouse",
+                            "type": "Expression"
+                        },
+                        "user_name": {
+                            "value": "@dataset().user_name",
+                            "type": "Expression"
+                        },
+                        "role": {
+                            "value": "@dataset().role",
+                            "type": "Expression"
+                        },
+                        "host": {
+                            "value": "@dataset().host",
+                            "type": "Expression"
+                        }
+                    }
+                },
+                "parameters": {
+                    "schema_name": {
+                        "type": "string"
+                    },
+                    "table_name": {
+                        "type": "string"
+                    },
+                    "account_name": {
+                        "type": "string"
+                    },
+                    "database": {
+                        "type": "string"
+                    },
+                    "warehouse": {
+                        "type": "string"
+                    },
+                    "user_name": {
+                        "type": "string"
+                    },
+                    "role": {
+                        "type": "string"
+                    },
+                    "host": {
+                        "type": "string"
+                    }
+                },
+                "annotations": [],
+                "type": "SnowflakeV2Table",
+                "schema": [],
+                "typeProperties": {
+                    "schema": "@dataset().schema_name",
+                    "table": "@dataset().table_name"
+                }
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/linkedServices/ls_snowflake')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ds_stage_customer')]",
+            "type": "Microsoft.DataFactory/factories/datasets",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "linkedServiceName": {
+                    "referenceName": "ls_snowflake",
+                    "type": "LinkedServiceReference",
+                    "parameters": {
+                        "account_name": "ve06046.east-us.azure",
+                        "database": "CHINOOK_DB",
+                        "warehouse": "CHINOOK_WH",
+                        "user_name": "chinook_user",
+                        "role": "CHINOOK_ROLE",
+                        "host": "ve06046.east-us.azure.snowflakecomputing.com"
+                    }
+                },
+                "annotations": [],
+                "type": "SnowflakeV2Table",
+                "schema": [],
+                "typeProperties": {
+                    "schema": "STAGE",
+                    "table": "CUSTOMER"
+                }
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/linkedServices/ls_snowflake')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/ds_dw_customer_dim')]",
+            "type": "Microsoft.DataFactory/factories/datasets",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "linkedServiceName": {
+                    "referenceName": "ls_snowflake",
+                    "type": "LinkedServiceReference",
+                    "parameters": {
+                        "account_name": "ve06046.east-us.azure",
+                        "database": "CHINOOK_DB",
+                        "warehouse": "CHINOOK_WH",
+                        "user_name": "chinook_user",
+                        "role": "CHINOOK_ROLE",
+                        "host": "ve06046.east-us.azure.snowflakecomputing.com"
+                    }
+                },
+                "annotations": [],
+                "type": "SnowflakeV2Table",
+                "schema": [],
+                "typeProperties": {
+                    "schema": "DW",
+                    "table": "CUSTOMER_DIM"
+                }
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/linkedServices/ls_snowflake')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/pl_sql_to_snowflake_stage')]",
+            "type": "Microsoft.DataFactory/factories/pipelines",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "activities": [
+                    {
+                        "name": "ForEach1",
+                        "type": "ForEach",
+                        "dependsOn": [],
+                        "userProperties": [],
+                        "typeProperties": {
+                            "items": {
+                                "value": "@pipeline().parameters.table_list",
+                                "type": "Expression"
+                            },
+                            "activities": [
+                                {
+                                    "name": "Copy_to_Parquet",
+                                    "type": "Copy",
+                                    "dependsOn": [],
+                                    "policy": {
+                                        "timeout": "0.12:00:00",
+                                        "retry": 0,
+                                        "retryIntervalInSeconds": 30,
+                                        "secureOutput": false,
+                                        "secureInput": false
+                                    },
+                                    "userProperties": [],
+                                    "typeProperties": {
+                                        "source": {
+                                            "type": "AzureSqlSource",
+                                            "queryTimeout": "02:00:00",
+                                            "partitionOption": "None"
+                                        },
+                                        "sink": {
+                                            "type": "ParquetSink",
+                                            "storeSettings": {
+                                                "type": "AzureBlobStorageWriteSettings"
+                                            },
+                                            "formatSettings": {
+                                                "type": "ParquetWriteSettings"
+                                            }
+                                        },
+                                        "enableStaging": false,
+                                        "translator": {
+                                            "type": "TabularTranslator",
+                                            "typeConversion": true,
+                                            "typeConversionSettings": {
+                                                "allowDataTruncation": true,
+                                                "treatBooleanAsNumber": false
+                                            }
+                                        }
+                                    },
+                                    "inputs": [
+                                        {
+                                            "referenceName": "ds_sql_server",
+                                            "type": "DatasetReference",
+                                            "parameters": {
+                                                "schema_name": "chinook",
+                                                "table_name": {
+                                                    "value": "@item()",
+                                                    "type": "Expression"
+                                                },
+                                                "server_name": "damg7370-sqldbserver.database.windows.net",
+                                                "database_name": "damg7370-DB",
+                                                "user_name": "chinook_user"
+                                            }
+                                        }
+                                    ],
+                                    "outputs": [
+                                        {
+                                            "referenceName": "ds_parquet",
+                                            "type": "DatasetReference",
+                                            "parameters": {
+                                                "container_name": "stage-data",
+                                                "directory_name": "chinook",
+                                                "file_name": {
+                                                    "value": "@concat(item(), '.parquet')",
+                                                    "type": "Expression"
+                                                }
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "name": "Copy_to_Snowflake_Stage",
+                                    "type": "Copy",
+                                    "dependsOn": [
+                                        {
+                                            "activity": "Copy_to_Parquet",
+                                            "dependencyConditions": [
+                                                "Succeeded"
+                                            ]
+                                        }
+                                    ],
+                                    "policy": {
+                                        "timeout": "0.12:00:00",
+                                        "retry": 0,
+                                        "retryIntervalInSeconds": 30,
+                                        "secureOutput": false,
+                                        "secureInput": false
+                                    },
+                                    "userProperties": [],
+                                    "typeProperties": {
+                                        "source": {
+                                            "type": "ParquetSource",
+                                            "storeSettings": {
+                                                "type": "AzureBlobStorageReadSettings",
+                                                "recursive": true,
+                                                "enablePartitionDiscovery": false
+                                            },
+                                            "formatSettings": {
+                                                "type": "ParquetReadSettings"
+                                            }
+                                        },
+                                        "sink": {
+                                            "type": "SnowflakeV2Sink",
+                                            "importSettings": {
+                                                "type": "SnowflakeImportCopyCommand"
+                                            }
+                                        },
+                                        "enableStaging": true,
+                                        "stagingSettings": {
+                                            "linkedServiceName": {
+                                                "referenceName": "ls_blob_storage_sas",
+                                                "type": "LinkedServiceReference"
+                                            }
+                                        }
+                                    },
+                                    "inputs": [
+                                        {
+                                            "referenceName": "ds_parquet",
+                                            "type": "DatasetReference",
+                                            "parameters": {
+                                                "container_name": "stage-data",
+                                                "directory_name": "chinook",
+                                                "file_name": {
+                                                    "value": "@concat(item(), '.parquet')",
+                                                    "type": "Expression"
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "outputs": [
+                                        {
+                                            "referenceName": "ds_snowflake_stage",
+                                            "type": "DatasetReference",
+                                            "parameters": {
+                                                "schema_name": "STAGE",
+                                                "table_name": {
+                                                    "value": "@toUpper(item())",
+                                                    "type": "Expression"
+                                                },
+                                                "account_name": "ve06046.east-us.azure",
+                                                "database": "CHINOOK_DB",
+                                                "warehouse": "CHINOOK_WH",
+                                                "user_name": "chinook_user",
+                                                "role": "CHINOOK_ROLE",
+                                                "host": "ve06046.east-us.azure.snowflakecomputing.com"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "policy": {
+                    "elapsedTimeMetric": {}
+                },
+                "parameters": {
+                    "table_list": {
+                        "type": "array",
+                        "defaultValue": [
+                            "Artist",
+                            "Genre",
+                            "Album",
+                            "Customer",
+                            "Invoice",
+                            "InvoiceLine"
+                        ]
+                    }
+                },
+                "annotations": []
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/datasets/ds_sql_server')]",
+                "[concat(variables('factoryId'), '/datasets/ds_parquet')]",
+                "[concat(variables('factoryId'), '/datasets/ds_snowflake_stage')]",
+                "[concat(variables('factoryId'), '/linkedServices/ls_blob_storage_sas')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/df_customer_dim')]",
+            "type": "Microsoft.DataFactory/factories/dataflows",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "type": "MappingDataFlow",
+                "typeProperties": {
+                    "sources": [
+                        {
+                            "dataset": {
+                                "referenceName": "ds_stage_customer",
+                                "type": "DatasetReference"
+                            },
+                            "name": "StageCustomer"
+                        },
+                        {
+                            "dataset": {
+                                "referenceName": "ds_dw_customer_dim",
+                                "type": "DatasetReference"
+                            },
+                            "name": "CustomerDim"
+                        }
+                    ],
+                    "sinks": [
+                        {
+                            "dataset": {
+                                "referenceName": "ds_dw_customer_dim",
+                                "type": "DatasetReference"
+                            },
+                            "name": "SinkCustomerDim"
+                        }
+                    ],
+                    "transformations": [
+                        {
+                            "name": "SourceHash"
+                        },
+                        {
+                            "name": "JoinCustomer"
+                        },
+                        {
+                            "name": "AlterRowCustomer"
+                        },
+                        {
+                            "name": "GenKey"
+                        },
+                        {
+                            "name": "FinalKey"
+                        },
+                        {
+                            "name": "SelectColumns"
+                        }
+                    ],
+                    "scriptLines": [
+                        "source(output(",
+                        "          CUSTOMERID as decimal(38,0),",
+                        "          FIRSTNAME as string,",
+                        "          LASTNAME as string,",
+                        "          COMPANY as string,",
+                        "          ADDRESS as string,",
+                        "          CITY as string,",
+                        "          STATE as string,",
+                        "          COUNTRY as string,",
+                        "          POSTALCODE as string,",
+                        "          PHONE as string,",
+                        "          FAX as string,",
+                        "          EMAIL as string,",
+                        "          SUPPORTREPID as decimal(38,0)",
+                        "     ),",
+                        "     allowSchemaDrift: true,",
+                        "     validateSchema: false,",
+                        "     format: 'table') ~> StageCustomer",
+                        "source(output(",
+                        "          CUSTOMER_KEY as decimal(10,0),",
+                        "          CUSTOMER_ID as decimal(10,0),",
+                        "          FIRST_NAME as string,",
+                        "          LAST_NAME as string,",
+                        "          COMPANY_NAME as string,",
+                        "          CITY as string,",
+                        "          STATE as string,",
+                        "          COUNTRY as string,",
+                        "          ZIP_CODE as string,",
+                        "          EMPLOYEE_ID as decimal(10,0),",
+                        "          IS_ACTIVE as string,",
+                        "          HASH_VALUE as string,",
+                        "          SOURCE_ID as string,",
+                        "          DATE_TO_WAREHOUSE as timestamp",
+                        "     ),",
+                        "     allowSchemaDrift: true,",
+                        "     validateSchema: false,",
+                        "     format: 'table') ~> CustomerDim",
+                        "StageCustomer derive(SOURCE_HASH_VALUE = md5(concat(coalesce(FIRSTNAME,''), coalesce(LASTNAME,''), coalesce(COMPANY,''), coalesce(CITY,''), coalesce(STATE,''), coalesce(COUNTRY,''), coalesce(POSTALCODE,''), coalesce(toString(SUPPORTREPID),'')))) ~> SourceHash",
+                        "SourceHash, CustomerDim join(CUSTOMERID == CUSTOMER_ID,",
+                        "     joinType:'left',",
+                        "     matchType:'exact',",
+                        "     ignoreSpaces: false,",
+                        "     broadcast: 'auto')~> JoinCustomer",
+                        "FinalKey alterRow(insertIf(isNull(CUSTOMER_ID)),",
+                        "     updateIf(CUSTOMER_ID == CUSTOMERID && SOURCE_HASH_VALUE != HASH_VALUE)) ~> AlterRowCustomer",
+                        "SelectColumns keyGenerate(output(NEW_KEY as long),",
+                        "     startAt: 1L,",
+                        "     stepValue: 1L) ~> GenKey",
+                        "GenKey derive(FINAL_CUSTOMER_KEY = iif(isNull(CUSTOMER_KEY), toInteger(NEW_KEY), toInteger(CUSTOMER_KEY))) ~> FinalKey",
+                        "JoinCustomer select(mapColumn(",
+                        "          CUSTOMERID,",
+                        "          FIRSTNAME,",
+                        "          LASTNAME,",
+                        "          COMPANY,",
+                        "          CITY = StageCustomer@CITY,",
+                        "          STATE = StageCustomer@STATE,",
+                        "          COUNTRY = StageCustomer@COUNTRY,",
+                        "          POSTALCODE,",
+                        "          SUPPORTREPID,",
+                        "          SOURCE_HASH_VALUE,",
+                        "          CUSTOMER_KEY,",
+                        "          CUSTOMER_ID,",
+                        "          HASH_VALUE",
+                        "     ),",
+                        "     skipDuplicateMapInputs: true,",
+                        "     skipDuplicateMapOutputs: true) ~> SelectColumns",
+                        "AlterRowCustomer sink(allowSchemaDrift: true,",
+                        "     validateSchema: false,",
+                        "     deletable:true,",
+                        "     insertable:true,",
+                        "     updateable:true,",
+                        "     upsertable:true,",
+                        "     keys:['CUSTOMER_ID'],",
+                        "     format: 'table',",
+                        "     skipDuplicateMapInputs: true,",
+                        "     skipDuplicateMapOutputs: true,",
+                        "     stageInsert: true,",
+                        "     mapColumn(",
+                        "          CUSTOMER_ID = CUSTOMERID,",
+                        "          FIRST_NAME = FIRSTNAME,",
+                        "          LAST_NAME = LASTNAME,",
+                        "          COMPANY_NAME = COMPANY,",
+                        "          CITY,",
+                        "          STATE,",
+                        "          COUNTRY,",
+                        "          ZIP_CODE = POSTALCODE,",
+                        "          EMPLOYEE_ID = SUPPORTREPID,",
+                        "          HASH_VALUE = SOURCE_HASH_VALUE,",
+                        "          CUSTOMER_KEY = FINAL_CUSTOMER_KEY",
+                        "     )) ~> SinkCustomerDim"
+                    ]
+                }
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/datasets/ds_stage_customer')]",
+                "[concat(variables('factoryId'), '/datasets/ds_dw_customer_dim')]"
+            ]
+        },
+        {
+            "name": "[concat(parameters('factoryName'), '/pl_dataflow_customer_dim')]",
+            "type": "Microsoft.DataFactory/factories/pipelines",
+            "apiVersion": "2018-06-01",
+            "properties": {
+                "activities": [
+                    {
+                        "name": "df_customer_dim",
+                        "type": "ExecuteDataFlow",
+                        "dependsOn": [],
+                        "policy": {
+                            "timeout": "0.12:00:00",
+                            "retry": 0,
+                            "retryIntervalInSeconds": 30,
+                            "secureOutput": false,
+                            "secureInput": false
+                        },
+                        "userProperties": [],
+                        "typeProperties": {
+                            "dataflow": {
+                                "referenceName": "df_customer_dim",
+                                "type": "DataFlowReference",
+                                "parameters": {},
+                                "datasetParameters": {
+                                    "StageCustomer": {},
+                                    "CustomerDim": {},
+                                    "SinkCustomerDim": {}
+                                }
+                            },
+                            "staging": {},
+                            "compute": {
+                                "coreCount": 8,
+                                "computeType": "General"
+                            },
+                            "traceLevel": "Fine"
+                        }
+                    }
+                ],
+                "policy": {
+                    "elapsedTimeMetric": {}
+                },
+                "annotations": []
+            },
+            "dependsOn": [
+                "[concat(variables('factoryId'), '/dataflows/df_customer_dim')]"
+            ]
+        }
+    ]
+}

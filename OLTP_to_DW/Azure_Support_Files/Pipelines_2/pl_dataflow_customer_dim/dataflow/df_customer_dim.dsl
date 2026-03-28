@@ -1,0 +1,90 @@
+source(output(
+		CUSTOMERID as decimal(38,0),
+		FIRSTNAME as string,
+		LASTNAME as string,
+		COMPANY as string,
+		ADDRESS as string,
+		CITY as string,
+		STATE as string,
+		COUNTRY as string,
+		POSTALCODE as string,
+		PHONE as string,
+		FAX as string,
+		EMAIL as string,
+		SUPPORTREPID as decimal(38,0)
+	),
+	allowSchemaDrift: true,
+	validateSchema: false,
+	format: 'table') ~> StageCustomer
+source(output(
+		CUSTOMER_KEY as decimal(10,0),
+		CUSTOMER_ID as decimal(10,0),
+		FIRST_NAME as string,
+		LAST_NAME as string,
+		COMPANY_NAME as string,
+		CITY as string,
+		STATE as string,
+		COUNTRY as string,
+		ZIP_CODE as string,
+		EMPLOYEE_ID as decimal(10,0),
+		IS_ACTIVE as string,
+		HASH_VALUE as string,
+		SOURCE_ID as string,
+		DATE_TO_WAREHOUSE as timestamp
+	),
+	allowSchemaDrift: true,
+	validateSchema: false,
+	format: 'table') ~> CustomerDim
+StageCustomer derive(SOURCE_HASH_VALUE = md5(concat(coalesce(FIRSTNAME,''), coalesce(LASTNAME,''), coalesce(COMPANY,''), coalesce(CITY,''), coalesce(STATE,''), coalesce(COUNTRY,''), coalesce(POSTALCODE,''), coalesce(toString(SUPPORTREPID),'')))) ~> SourceHash
+SourceHash, CustomerDim join(CUSTOMERID == CUSTOMER_ID,
+	joinType:'left',
+	matchType:'exact',
+	ignoreSpaces: false,
+	broadcast: 'auto')~> JoinCustomer
+FinalKey alterRow(insertIf(isNull(CUSTOMER_ID)),
+	updateIf(CUSTOMER_ID == CUSTOMERID && SOURCE_HASH_VALUE != HASH_VALUE)) ~> AlterRowCustomer
+SelectColumns keyGenerate(output(NEW_KEY as long),
+	startAt: 1L,
+	stepValue: 1L) ~> GenKey
+GenKey derive(FINAL_CUSTOMER_KEY = iif(isNull(CUSTOMER_KEY), toInteger(NEW_KEY), toInteger(CUSTOMER_KEY))) ~> FinalKey
+JoinCustomer select(mapColumn(
+		CUSTOMERID,
+		FIRSTNAME,
+		LASTNAME,
+		COMPANY,
+		CITY = StageCustomer@CITY,
+		STATE = StageCustomer@STATE,
+		COUNTRY = StageCustomer@COUNTRY,
+		POSTALCODE,
+		SUPPORTREPID,
+		SOURCE_HASH_VALUE,
+		CUSTOMER_KEY,
+		CUSTOMER_ID,
+		HASH_VALUE
+	),
+	skipDuplicateMapInputs: true,
+	skipDuplicateMapOutputs: true) ~> SelectColumns
+AlterRowCustomer sink(allowSchemaDrift: true,
+	validateSchema: false,
+	deletable:true,
+	insertable:true,
+	updateable:true,
+	upsertable:true,
+	keys:['CUSTOMER_ID'],
+	format: 'table',
+	skipDuplicateMapInputs: true,
+	skipDuplicateMapOutputs: true,
+	stageInsert: true,
+	mapColumn(
+		CUSTOMER_ID = CUSTOMERID,
+		FIRST_NAME = FIRSTNAME,
+		LAST_NAME = LASTNAME,
+		COMPANY_NAME = COMPANY,
+		CITY,
+		STATE,
+		COUNTRY,
+		ZIP_CODE = POSTALCODE,
+		EMPLOYEE_ID = SUPPORTREPID,
+		HASH_VALUE = SOURCE_HASH_VALUE,
+		CUSTOMER_KEY = FINAL_CUSTOMER_KEY
+	)) ~> SinkCustomerDim

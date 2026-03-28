@@ -1,0 +1,68 @@
+{
+    "name": "ds_snowflake_stage",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_snowflake",
+            "type": "LinkedServiceReference",
+            "parameters": {
+                "account_name": {
+                    "value": "@dataset().account_name",
+                    "type": "Expression"
+                },
+                "database": {
+                    "value": "@dataset().database",
+                    "type": "Expression"
+                },
+                "warehouse": {
+                    "value": "@dataset().warehouse",
+                    "type": "Expression"
+                },
+                "user_name": {
+                    "value": "@dataset().user_name",
+                    "type": "Expression"
+                },
+                "role": {
+                    "value": "@dataset().role",
+                    "type": "Expression"
+                },
+                "host": {
+                    "value": "@dataset().host",
+                    "type": "Expression"
+                }
+            }
+        },
+        "parameters": {
+            "schema_name": {
+                "type": "string"
+            },
+            "table_name": {
+                "type": "string"
+            },
+            "account_name": {
+                "type": "string"
+            },
+            "database": {
+                "type": "string"
+            },
+            "warehouse": {
+                "type": "string"
+            },
+            "user_name": {
+                "type": "string"
+            },
+            "role": {
+                "type": "string"
+            },
+            "host": {
+                "type": "string"
+            }
+        },
+        "annotations": [],
+        "type": "SnowflakeV2Table",
+        "schema": [],
+        "typeProperties": {
+            "schema": "@dataset().schema_name",
+            "table": "@dataset().table_name"
+        }
+    }
+}

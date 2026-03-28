@@ -1,0 +1,6 @@
+selected resource name:		ds_parquet
+selected resource type:		dataset
+factory name:			damg7370chinookadf
+factory location:		northcentralus
+subscription id:		6f251915-53b4-4e69-ad24-19541c4411fa
+time of download (UTC):		Sat, 14 Mar 2026 06:04:49 GMT

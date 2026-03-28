@@ -1,0 +1,42 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "factoryName": {
+            "value": "damg7370chinookadf"
+        },
+        "ls_keyvault_properties_typeProperties_baseUrl": {
+            "value": "https://damg7370chinookkv.vault.azure.net/"
+        },
+        "ls_blob_storage_properties_typeProperties_serviceEndpoint": {
+            "value": "https://damg7370chinookstore.blob.core.windows.net/"
+        },
+        "ls_blob_storage_sas_sasUri": {
+            "value": ""
+        },
+        "ls_azure_sql_db_properties_typeProperties_server": {
+            "value": "@{linkedService().server_name}"
+        },
+        "ls_azure_sql_db_properties_typeProperties_database": {
+            "value": "@{linkedService().database_name}"
+        },
+        "ls_azure_sql_db_properties_typeProperties_userName": {
+            "value": "@{linkedService().user_name}"
+        },
+        "ls_snowflake_properties_typeProperties_database": {
+            "value": "@{linkedService().database}"
+        },
+        "ls_snowflake_properties_typeProperties_role": {
+            "value": "@{linkedService().role}"
+        },
+        "ls_snowflake_properties_typeProperties_host": {
+            "value": "@{linkedService().host}"
+        },
+        "containerUri": {
+            "value": ""
+        },
+        "containerSasToken": {
+            "value": ""
+        }
+    }
+}

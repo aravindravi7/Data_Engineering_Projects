@@ -1,0 +1,24 @@
+{
+    "name": "ds_dw_customer_dim",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_snowflake",
+            "type": "LinkedServiceReference",
+            "parameters": {
+                "account_name": "ve06046.east-us.azure",
+                "database": "CHINOOK_DB",
+                "warehouse": "CHINOOK_WH",
+                "user_name": "chinook_user",
+                "role": "CHINOOK_ROLE",
+                "host": "ve06046.east-us.azure.snowflakecomputing.com"
+            }
+        },
+        "annotations": [],
+        "type": "SnowflakeV2Table",
+        "schema": [],
+        "typeProperties": {
+            "schema": "DW",
+            "table": "CUSTOMER_DIM"
+        }
+    }
+}
